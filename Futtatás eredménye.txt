@@ -1,0 +1,74 @@
+PS C:\TypeScript\TS-Vizsga\event-manager> npm start    
+
+> event-manager@1.0.0 start
+> npm run build && node --experimental-specifier-resolution=node ./dist/index.js
+
+
+> event-manager@1.0.0 build
+> tsc
+
+[LOG] addEvent meghívva [
+  BirthdayEvent {
+    id: 1,
+    name: 'Ádám születésnapja',
+    location: 'Budapest',
+    date: 2026-01-01T00:00:00.000Z,
+    category: 'Születésnap',
+    celebrant: 'Ádám'
+  }
+]
+[LOG] addEvent meghívva [
+  ConcertEvent {
+    id: 2,
+    name: 'Nyári Rock Koncert',
+    location: 'Szeged',
+    date: 2026-08-10T00:00:00.000Z,
+    category: 'Koncert',
+    artist: 'Metallica'
+  }
+]
+[LOG] addEvent meghívva [
+  FestivalEvent {
+    id: 3,
+    name: 'Balatoni Fesztivál',
+    location: 'Balatonfüred',
+    date: 2026-08-20T00:00:00.000Z,
+    category: 'Fesztivál',
+    days: 4
+  }
+]
+[LOG] addParticipant meghívva [ Participant { id: 1, name: 'Kiss Péter', email: 'peter@gmail.com' } ]
+[LOG] addParticipant meghívva [ Participant { id: 2, name: 'Nagy Anna', email: 'anna@gmail.com' } ]
+[LOG] registerParticipant meghívva [ 1, 1 ]
+[LOG] registerParticipant meghívva [ 1, 2 ]
+
+Összes rendezvény:
+- Ádám születésnapja | Budapest | Születésnap | Születésnapi esemény, ünnepelt: Ádám
+- Nyári Rock Koncert | Szeged | Koncert | Koncert, fellépő: Metallica
+- Balatoni Fesztivál | Balatonfüred | Fesztivál | Fesztivál, időtartam: 4 nap
+
+Egy rendezvény lekérdezése ID alapján:
+Ádám születésnapja - Születésnapi esemény, ünnepelt: Ádám
+
+Születésnapi rendezvények:
+- Ádám születésnapja
+
+Résztvevők az 1-es rendezvényen:
+- Kiss Péter | peter@gmail.com
+- Nagy Anna | anna@gmail.com
+[LOG] updateEvent meghívva [ 1, 'Ádám 19. születésnapja', 'Debrecen', 2026-07-16T00:00:00.000Z ]
+
+Módosítás után:
+Ádám 19. születésnapja | Debrecen
+[LOG] removeParticipantFromEvent meghívva [ 1, 2 ]
+
+Résztvevők eltávolítás után:
+- Kiss Péter
+[LOG] removeEvent meghívva [ 2 ]
+
+Törlés után az összes rendezvény:
+- Ádám 19. születésnapja
+- Balatoni Fesztivál
+
+Résztvevő adatai ID alapján:
+Név: Kiss Péter, email: peter@gmail.com

@@ -1,0 +1,28 @@
+PS C:\TypeScript\TS-Vizsga\event-manager> npm test
+
+> event-manager@1.0.0 test
+> jest
+
+  console.log
+    [LOG] addEvent meghívva [
+      BirthdayEvent {
+        id: 1,
+        name: 'Teszt születésnap',
+        location: 'Budapest',
+        date: 2026-07-15T00:00:00.000Z,
+        category: 'Születésnap',
+        celebrant: 'Ádám'
+      }
+    ]
+
+      at EventManager.Log.descriptor.value (src/decorators/log.ts:9:17)
+
+ PASS  src/tests/EventManager.test.ts
+  EventManager
+    √ Rendezvény hozzáadása és lekérdezése (50 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        1.977 s
+Ran all test suites.
